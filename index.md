@@ -67,8 +67,8 @@ The entity search data table (TAB2) lists appimage forum inquiries ranked by the
 | 15 | Lunar Client window fully transparent | 2 | 1291 | appimage | lunar client |  | Incorrect output / behaviour |
 | 9 | Many errors with musescore | 1 | 384 | appimage | musescore |  | Incorrect output / behaviour |
 | 13 | Openshot 3.0 fails to start | 1 | 911 | appimage | openshot 3.0 |  | Loading / startup |
-
- **TAB2** \- Third-Party Software entity search results for “appimage” ranked by number of replies, with named entities and problem states derived from subject lines. 
+ 
+ **TAB2** \- Third-Party Software entity search results for “appimage” ranked by number of replies, with named entities and problem states derived from subject lines.
 ---
 ## Section 3\. The appimage logic tree groups Appimage, PCSX2, Libwebkit2gtk-4.0.so.37, Terminal, and OpenShot3.0 under the Loading/Startup problem state.
 
